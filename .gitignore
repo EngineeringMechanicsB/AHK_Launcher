@@ -1,0 +1,16 @@
+# AHK compiled binaries
+*.exe
+
+# Config cache
+*.ini.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
